@@ -6973,7 +6973,7 @@ function FunctionCApp() {
       `}</style>
 
       {/* ==================== TOP NAVBAR ==================== */}
-      <header className="sticky top-0 z-40 surface-header-bar backdrop-blur-md border-b border-[#263147]">
+      <header className="sticky top-0 z-50 pt-[env(safe-area-inset-top)] surface-header-bar backdrop-blur-md border-b border-[#263147]">
         <div className="max-w-5xl mx-auto px-3 sm:px-4 h-14 sm:h-16 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 sm:gap-3 min-w-0">
             <button
@@ -7072,7 +7072,7 @@ function FunctionCApp() {
         <nav
           id="tour-mobile-nav"
           aria-label="Mobile Navigation Tabs"
-          className="md:hidden border-t border-[#263147]/70 px-2.5 py-1.5 flex items-center justify-between gap-1 surface-header-bar"
+          className="md:hidden border-t border-[#263147]/70 px-2.5 py-1.5 flex items-center justify-between gap-1 overflow-x-auto whitespace-nowrap surface-header-bar"
         >
           {tabs.map((t) => {
             const active = state.activeTab === t.id;
