@@ -6973,7 +6973,7 @@ function FunctionCApp() {
       `}</style>
 
       {/* ==================== TOP NAVBAR ==================== */}
-      <header className="sticky top-0 z-50 pt-[env(safe-area-inset-top)] surface-header-bar backdrop-blur-md border-b border-[#263147]">
+      <header className="sticky top-0 z-40 pt-[env(safe-area-inset-top)] surface-header-bar backdrop-blur-md border-b border-[#263147]">
         <div className="max-w-5xl mx-auto px-3 sm:px-4 h-14 sm:h-16 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 sm:gap-3 min-w-0">
             <button
