@@ -7283,7 +7283,7 @@ function FunctionCApp() {
           <div>
             <div
               id="tour-search"
-              className="sticky top-[102px] md:top-16 z-30 -mx-3 sm:-mx-4 px-3 sm:px-4 py-2.5 sm:py-3 mb-4 sm:mb-5 bg-[#0b0e14]/95 backdrop-blur-md border-b border-[#263147]/80"
+              className="sticky top-[calc(102px+env(safe-area-inset-top))] md:top-16 z-30 -mx-3 sm:-mx-4 px-3 sm:px-4 py-2.5 sm:py-3 mb-4 sm:mb-5 bg-[#0b0e14]/95 backdrop-blur-md border-b border-[#263147]/80"
             >
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
                 <div className="relative flex-1">
